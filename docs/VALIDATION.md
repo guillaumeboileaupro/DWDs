@@ -20,3 +20,8 @@
 - DWD-06: Provide small synthetic catalogues, CLI and notebooks; keep large data external and identified.
 
 Scientific results and performance targets are not established by documentation or contract tests alone.
+
+## Implemented numerical reference and current limitations
+
+- DWD-03.1 / DWD-03.2: tests check edge inclusion, weight conservation with out-of-band populations, per-Hz normalization, compensated summation and invalid data. The algorithm retains O(number of bins) accumulator memory.
+- Limitations: input frequencies must already be observed GW frequencies; there is no cosmological formation integral, flux or PSD normalization, directional projection or sampling uncertainty estimate yet.

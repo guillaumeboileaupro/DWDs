@@ -10,6 +10,8 @@ Weighted population catalogues, source model descriptions, aggregate foreground 
 
 `PopulationEntry` validates basic weighted catalogue records; `total_weight` aggregates iterable weights without materializing a new list.
 
+Weighted observed GW frequency counts complement the existing population contracts. The streaming histogram returns explicit out-of-band weights and counts per Hz, without claiming a foreground strain or event rate.
+
 ## Technology
 
 Python; optional native kernels. Linux is the target platform. Software releases are distributed through GitHub Releases and applicable Python and Conda package channels.

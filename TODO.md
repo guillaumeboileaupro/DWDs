@@ -18,3 +18,7 @@ Complete these checkpoints within their parent tasks; keep the parent open until
 - [ ] **DWD-03.2 - Develop Galactic and directional population spectra**: Separate spatial distribution, intrinsic population spectral output and detector-time modulation; test sky-map normalization and weights.
 - [ ] **DWD-05.1 - Validate phenomenological spectrum fits**: Test smooth spectral shape normalization, knee and asymptotic slopes, convergence with sample size, uncertainty and comparisons to independent scientific references.
 - [ ] **DWD-05.2 - Provide population sensitivity experiments**: Vary one physical assumption at a time and document effects on spectra and uncertainty; distinguish signal detectability from parameter identifiability.
+
+## Current implementation evidence
+
+- DWD-03.1, DWD-03.2: Weighted observed GW frequency counts complement the existing population contracts. The streaming histogram returns explicit out-of-band weights and counts per Hz, without claiming a foreground strain or event rate. See [validation](docs/VALIDATION.md). Checkpoints remain open for the outstanding acceptance criteria.
