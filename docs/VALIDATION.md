@@ -25,3 +25,8 @@ Scientific results and performance targets are not established by documentation 
 
 - DWD-03.1 / DWD-03.2: tests check edge inclusion, weight conservation with out-of-band populations, per-Hz normalization, compensated summation and invalid data. The algorithm retains O(number of bins) accumulator memory.
 - Limitations: input frequencies must already be observed GW frequencies; there is no cosmological formation integral, flux or PSD normalization, directional projection or sampling uncertainty estimate yet.
+
+## Spectral research reference
+
+- DWD-03.2 / DWD-05.1: Eq. (26) of [Boileau et al., MNRAS 2021](https://doi.org/10.1093/mnras/stab2575) is verified against direct evaluation, reference-frequency normalization and an extreme-ratio fixture. The input coefficient A is not the amplitude at the reference frequency. No Galactic modulation or physical formation integral is implied.
+- Extragalactic population research reference: [Gravitational-Wave Background from Extragalactic Double White Dwarfs for LISA](https://arxiv.org/abs/2506.18390).

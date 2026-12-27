@@ -22,3 +22,7 @@ Complete these checkpoints within their parent tasks; keep the parent open until
 ## Current implementation evidence
 
 - DWD-03.1, DWD-03.2: Weighted observed GW frequency counts complement the existing population contracts. The streaming histogram returns explicit out-of-band weights and counts per Hz, without claiming a foreground strain or event rate. See [validation](docs/VALIDATION.md). Checkpoints remain open for the outstanding acceptance criteria.
+
+## Current spectral research implementation
+
+- An independent smooth broken-power-law Galactic foreground template complements weighted population counts. See [validation](docs/VALIDATION.md). Further acceptance criteria remain open.
