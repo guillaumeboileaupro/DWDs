@@ -6,3 +6,15 @@
 - [ ] **DWD-04 - Implement LISA adapter**: Project detector-independent signals using documented response conventions; keep the population library usable without LISA.
 - [ ] **DWD-05 - Validate and benchmark population calculations**: Compare reference calculations, weights, spectra, sampling error and memory scaling.
 - [ ] **DWD-06 - Deliver user workflows**: Provide small synthetic catalogues, CLI and notebooks; keep large data external and identified.
+
+## Implementation checkpoints
+
+Complete these checkpoints within their parent tasks; keep the parent open until its acceptance checks are satisfied.
+
+- [ ] **DWD-01.1 - Define weighted formation and present-day catalogues**: Distinguish formation rates, extant binaries, source and observed frequencies, white-dwarf types and weights. Validate units and mutually exclusive classification.
+- [ ] **DWD-02.1 - Develop population formation and binary-evolution interfaces**: Keep alternative population synthesis models distinct. Record formation history, metallicity, initial mass normalization and delay distributions; test controlled scenarios.
+- [ ] **DWD-02.2 - Develop orbital evolution and spectral emission**: Separate detached circular systems from interacting systems. Define Roche-limit, transfer and tidal model domains; test valid limiting cases and termination.
+- [ ] **DWD-03.1 - Develop extragalactic foreground integrals**: Integrate weighted populations over redshift, formation history and source spectra; check contributions by class, redshift and model scenario close to the total.
+- [ ] **DWD-03.2 - Develop Galactic and directional population spectra**: Separate spatial distribution, intrinsic population spectral output and detector-time modulation; test sky-map normalization and weights.
+- [ ] **DWD-05.1 - Validate phenomenological spectrum fits**: Test smooth spectral shape normalization, knee and asymptotic slopes, convergence with sample size, uncertainty and comparisons to independent scientific references.
+- [ ] **DWD-05.2 - Provide population sensitivity experiments**: Vary one physical assumption at a time and document effects on spectra and uncertainty; distinguish signal detectability from parameter identifiability.

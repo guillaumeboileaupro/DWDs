@@ -54,3 +54,21 @@ Provide small synthetic catalogues, CLI and notebooks; keep large data external 
 2. Implement the domain-specific functionality and compare against documented references.
 3. Integrate compatible dependency releases with contract tests.
 4. Qualify Linux distribution artifacts and document limitations.
+
+## Implementation sequence and acceptance
+
+Own detector-independent double white dwarf populations, orbital evolution and emitted foregrounds. LISA response is optional through an adapter; classical inference is not part of this package.
+
+Start with contracts and independently runnable synthetic fixtures. Implement model families in isolation; integrate only compatible interfaces. Run scientific reference comparisons separately from software checks.
+
+| Checkpoint | Parent | Work | Acceptance evidence |
+| --- | --- | --- | --- |
+| DWD-01.1 | DWD-01 | Define weighted formation and present-day catalogues | Distinguish formation rates, extant binaries, source and observed frequencies, white-dwarf types and weights. Validate units and mutually exclusive classification. |
+| DWD-02.1 | DWD-02 | Develop population formation and binary-evolution interfaces | Keep alternative population synthesis models distinct. Record formation history, metallicity, initial mass normalization and delay distributions; test controlled scenarios. |
+| DWD-02.2 | DWD-02 | Develop orbital evolution and spectral emission | Separate detached circular systems from interacting systems. Define Roche-limit, transfer and tidal model domains; test valid limiting cases and termination. |
+| DWD-03.1 | DWD-03 | Develop extragalactic foreground integrals | Integrate weighted populations over redshift, formation history and source spectra; check contributions by class, redshift and model scenario close to the total. |
+| DWD-03.2 | DWD-03 | Develop Galactic and directional population spectra | Separate spatial distribution, intrinsic population spectral output and detector-time modulation; test sky-map normalization and weights. |
+| DWD-05.1 | DWD-05 | Validate phenomenological spectrum fits | Test smooth spectral shape normalization, knee and asymptotic slopes, convergence with sample size, uncertainty and comparisons to independent scientific references. |
+| DWD-05.2 | DWD-05 | Provide population sensitivity experiments | Vary one physical assumption at a time and document effects on spectra and uncertainty; distinguish signal detectability from parameter identifiability. |
+
+Record the exact test command, input/model versions, expected quantities and tolerance rationale in the validation documentation. Mark a checkpoint complete only when its required evidence exists.
