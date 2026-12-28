@@ -26,3 +26,8 @@ Complete these checkpoints within their parent tasks; keep the parent open until
 ## Current spectral research implementation
 
 - An independent smooth broken-power-law Galactic foreground template complements weighted population counts. See [validation](docs/VALIDATION.md). Further acceptance criteria remain open.
+
+## Observation and spectral qualification checkpoints
+
+- [ ] Validate an independently specified one-binary, then small weighted present-day population fixture: orbital vs GW frequency, mass/distance, weights and observing duration. Check bin counts and integrated foreground normalization independently before fitting an unresolved spectral model.
+- [ ] Keep a separate LISA-projected observation fixture with qualified TDI response; distinguish resolved catalogue counts from residual foreground power.
