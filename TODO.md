@@ -31,3 +31,8 @@ Complete these checkpoints within their parent tasks; keep the parent open until
 
 - [ ] Validate an independently specified one-binary, then small weighted present-day population fixture: orbital vs GW frequency, mass/distance, weights and observing duration. Check bin counts and integrated foreground normalization independently before fitting an unresolved spectral model.
 - [ ] Keep a separate LISA-projected observation fixture with qualified TDI response; distinguish resolved catalogue counts from residual foreground power.
+
+## Next integrated scientific milestones (2026-12-29)
+
+- [ ] **DWD-03.3**: On a small weighted detached circular catalogue, derive finite-observation Fourier strain contributions from independently qualified waveforms. Verify integrated mean-square strain, leakage across frequency bins and source-weight normalization separately from counts/Hz. Use disjoint resolved/unresolved masks; preserve coherent cross terms for overlapping sources.
+- [ ] **DWD-04.1**: Supply sample sky directions and latent h_plus/h_cross to LISA-Source; require independently qualified broadband LISA-TDI response before claiming seasonal Galactic foreground modulation. Compare monopole and directional segment covariance, and retain separate intrinsic and projected spectra.
