@@ -36,3 +36,8 @@ Complete these checkpoints within their parent tasks; keep the parent open until
 
 - [ ] **DWD-03.3**: On a small weighted detached circular catalogue, derive finite-observation Fourier strain contributions from independently qualified waveforms. Verify integrated mean-square strain, leakage across frequency bins and source-weight normalization separately from counts/Hz. Use disjoint resolved/unresolved masks; preserve coherent cross terms for overlapping sources.
 - [ ] **DWD-04.1**: Supply sample sky directions and latent h_plus/h_cross to LISA-Source; require independently qualified broadband LISA-TDI response before claiming seasonal Galactic foreground modulation. Compare monopole and directional segment covariance, and retain separate intrinsic and projected spectra.
+
+## Native-first architecture correction
+
+- [ ] **Native production gate**: Implement population and frequency-bin reductions in Rust, with optional C++/GPU for validated heavy numerical work; retain Python catalog ingestion and plotting interfaces, independent Galactic/extragalactic fixtures. Record owned native API, shared data schema, independent scientific parity, Linux build, parallel CPU and bounded-memory measurements. Qualify CUDA/ROCm and distributed execution by workload; do not close this gate on documentation or Python-only tests.
+- [ ] **Constants and configuration gate**: Audit all physical literals and consume versioned GW-Constants where applicable; retain explicit configuration, reference fixtures and historical parameter sets; test unit and binary64 parity.
