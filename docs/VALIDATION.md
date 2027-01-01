@@ -30,3 +30,18 @@ Scientific results and performance targets are not established by documentation 
 
 - DWD-03.2 / DWD-05.1: Eq. (26) of [Boileau et al., MNRAS 2021](https://doi.org/10.1093/mnras/stab2575) is verified against direct evaluation, reference-frequency normalization and an extreme-ratio fixture. The input coefficient A is not the amplitude at the reference frequency. No Galactic modulation or physical formation integral is implied.
 - Extragalactic population research reference: [Gravitational-Wave Background from Extragalactic Double White Dwarfs for LISA](https://arxiv.org/abs/2506.18390).
+
+## Formation and present-day catalogues (DWD-01.1)
+
+`dwds.catalogues` keeps formation rates (binaries per year) separate from present-day numbers. Masses, rates, durations and orbital frequencies are in the source frame. The observed gravitational-wave frequency is 2 f_orb/(1+z). The caller supplies G Msun/c^3 in seconds.
+
+| Check | Separate reference |
+| --- | --- |
+| Evolution time | Peters formula in separation form with Kepler's law, relative 1e-12 |
+| Frequency after a given time | Fourth-order Runge-Kutta integration, relative 1e-10 |
+| Total number | Rate times the smaller of formation duration and detached lifetime, relative 1e-12 |
+| Number in observed bands | Rate times the time in each band, including redshift, within one catalogue entry per edge |
+| Population | 40,000 random births, five standard errors |
+| Classes | The nine ordered type pairs give six exclusive classes with conserved weight |
+
+Limits: numerical fixture; circular detached binaries, gravitational radiation only, constant formation rate and explicit final frequency. Tides, mass transfer, metallicity and population synthesis are not modelled.

@@ -11,7 +11,7 @@
 
 Complete these checkpoints within their parent tasks; keep the parent open until its acceptance checks are satisfied.
 
-- [ ] **DWD-01.1 - Define weighted formation and present-day catalogues**: Distinguish formation rates, extant binaries, source and observed frequencies, white-dwarf types and weights. Validate units and mutually exclusive classification.
+- [x] **DWD-01.1 - Define weighted formation and present-day catalogues**: Distinguish formation rates, extant binaries, source and observed frequencies, white-dwarf types and weights. Validate units and mutually exclusive classification.
 - [ ] **DWD-02.1 - Develop population formation and binary-evolution interfaces**: Keep alternative population synthesis models distinct. Record formation history, metallicity, initial mass normalization and delay distributions; test controlled scenarios.
 - [ ] **DWD-02.2 - Develop orbital evolution and spectral emission**: Separate detached circular systems from interacting systems. Define Roche-limit, transfer and tidal model domains; test valid limiting cases and termination.
 - [ ] **DWD-03.1 - Develop extragalactic foreground integrals**: Integrate weighted populations over redshift, formation history and source spectra; check contributions by class, redshift and model scenario close to the total.
