@@ -43,6 +43,7 @@ The two closure checks and the constant-rate check separate formation from the p
 
 | Interface | Input | Output |
 | --- | --- | --- |
+| `dwds.catalogues.present_day_catalogue` | `FormedBinary` entries with source-frame rates, formation duration in yr, G Msun/c^3 in s, steps | `PresentBinary` entries with expected numbers; `to_document` and `from_document` give JSON, schema `dwds/present-day-catalogue/1` |
 | `population.PopulationEntry`, `total_weight` | Identifier, orbital frequency in Hz, multiplicity | Validated entry; compensated total |
 | `frequency_bins.observed_frequency_counts` | Pairs of observed GW frequency in Hz and multiplicity; bin edges | Counts per bin, underflow and overflow; `densities_per_hz` |
 | `foreground.broken_power_omega` | Frequency and reference in Hz, two amplitudes, two slopes | Omega |
@@ -59,8 +60,8 @@ The evidence level is **numerical fixture**. All systems have one chirp mass and
 
 | Open item | Consequence for notebooks |
 | --- | --- |
-| DWD-01.1, catalogue contract | Formation time, masses, sky position and distance are not part of the package schema |
-| DWD-02.1, DWD-02.2, formation and evolution | No star formation history, binary evolution, mass transfer or tides; the evolution above belongs to the fixture only |
+| DWD-01, catalogue contract | Sky position, distance and published population catalogues are not part of the package schema |
+| DWD-02.1, DWD-02.2, formation and evolution | Gravitational radiation and a constant formation rate only; no star formation history, mass transfer or tides |
 | DWD-03.1, DWD-03.2, foregrounds | No foreground is computed from a population |
 | DWD-04.1, LISA adapter | No orbital modulation, TDI projection or SNR |
 | DWD-05.2, completeness | The resolved fraction is a fixture rule, not a survey completeness |
